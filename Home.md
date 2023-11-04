@@ -3,7 +3,6 @@
 ### A typical top-level directory layout
 
     .
-    .
 └── src/
     ├── components/
     │   ├── elements/
