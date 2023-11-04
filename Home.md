@@ -3,7 +3,7 @@
 ### A typical top-level directory layout
 
     .
-└── src/
+    src/
     ├── components/
     │   ├── elements/
     │   │   ├── button/
@@ -61,3 +61,5 @@
 
 > Use short lowercase names at least for the top-level files and folders except
 > `LICENSE`, `README.md`
+
+### Source files
