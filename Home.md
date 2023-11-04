@@ -1,6 +1,4 @@
-> Folder structure options and naming conventions for software projects
-
-### A typical top-level directory layout
+folder structure
 
     .
     src/
@@ -59,7 +57,3 @@
         ├── ...
         └── index.ts
 
-> Use short lowercase names at least for the top-level files and folders except
-> `LICENSE`, `README.md`
-
-### Source files
